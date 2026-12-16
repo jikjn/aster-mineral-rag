@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>ASTER 成矿理论解读</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-mark">ASTER</div>
+      <div><h1>影像与成矿理论解读</h1><p>选择公开影像，用成矿模型解释可见的地表线索</p></div>
+      <span class="local-badge">本机运行</span>
+    </header>
+    <main>
+      <section class="intro card">
+        <div>
+          <p class="eyebrow">ASTER 遥感 · 矿床模型 RAG</p>
+          <h2>从影像线索读懂探矿依据</h2>
+          <p>选一个澳大利亚公开场景和最多三张图。提问后，系统会检索相关 ASTER 产品说明与成矿模型，再结合图像回答。</p>
+        </div>
+        <p class="privacy">问题和所选缩略图会发送到你在本机配置的模型服务。原始 GeoTIFF 留在本机，API Key 不会传到浏览器。</p>
+      </section>
+
+      <section class="card inputs" aria-labelledby="images-title">
+        <div class="section-head"><div><p class="eyebrow">第一步</p><h2 id="images-title">选择影像资料</h2></div><span id="scene-count" class="badge">读取中</span></div>
+        <div class="scene-row">
+          <label class="scene-select">影像场景<select id="scene-select" disabled></select></label>
+          <p id="scene-meta" class="scene-meta"></p>
+        </div>
+        <div id="layer-grid" class="layer-grid" aria-live="polite"></div>
+        <p class="footnote">颜色是各图层数值的显示拉伸，不代表矿物含量、金品位或找矿概率。GeoVIEW 矿点记录仅作位置背景。</p>
+      </section>
+
+      <section class="card chat-card" aria-labelledby="chat-title">
+        <div class="section-head"><div><p class="eyebrow">第二步</p><h2 id="chat-title">自由提问</h2></div><span id="selected-count" class="badge">已选 0 张</span></div>
+        <div id="conversation" class="conversation" aria-live="polite">
+          <p class="empty-state">例如，问“这几张图分别显示了什么线索？它们和哪些金矿成矿理论有关？”</p>
+        </div>
+        <form id="question-form">
+          <label class="sr-only" for="question">输入问题</label>
+          <textarea id="question" rows="4" maxlength="8000" placeholder="输入你想问的问题，可以直接用自己的话"></textarea>
+          <div class="form-foot"><span id="form-status" role="status">回答会结合选中图像和检索到的理论资料。</span><button id="send-button" type="submit" disabled>发送问题</button></div>
+        </form>
+      </section>
+
+      <footer><a href="/docs/EXPLAINER.md">系统原理解说</a><span>线索解释用于理解影像，不等于确认发现矿体。</span></footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

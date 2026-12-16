@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "source": "Curated from cited public ASTER product notes and mineral-deposit models",
+  "documents": [
+    {
+      "id": "aster-product-types",
+      "title": "如何读懂 ASTER 地学图层",
+      "keywords": [
+        "ASTER",
+        "图层",
+        "图像",
+        "指数",
+        "含量",
+        "组成",
+        "content",
+        "composition",
+        "index",
+        "波段",
+        "像素",
+        "false color",
+        "color map"
+      ],
+      "text": "这些图层是 ASTER 卫星不同波段的光谱比值或组合产品。Content 通常表现某类矿物组的吸收强弱代理；Composition 根据吸收位置变化表现矿物组合/化学组成的相对差异；Index 是对一类物质有响应的比值，不等于含量。图中颜色和数值是该产品的显示拉伸或光谱指标，不是金品位、含矿量、成矿概率或预测分数。先辨认具体产品和波段，再解释它反映的地表性质。",
+      "caveat": "这些产品观测地表或近地表光谱响应。表层覆盖、植被、风化搬运、粒度、云、阴影、地形和校正误差会改变图像。不同图层相似的亮斑不能单独证明热液蚀变或存在矿体。",
+      "source": "CSIRO, Australian ASTER Geoscience Product Notes, overview of content/composition/index products (2012)",
+      "url": "https://geodownloads.dmp.wa.gov.au/downloads/geophysics/71088/Australian_ASTER_Geoscience_Product_Notes.pdf"
+    },
+    {
+      "id": "ferric-oxide-content",
+      "title": "Ferric Oxide Content 铁氧化物含量",
+      "layers": [
+        "Ferric_Oxide_Content"
+      ],
+      "keywords": [
+        "iron oxide",
+        "ferric",
+        "hematite",
+        "goethite",
+        "jarosite",
+        "铁氧化物",
+        "赤铁矿",
+        "针铁矿",
+        "黄钾铁矾",
+        "铁帽",
+        "风化"
+      ],
+      "text": "产品比值为 ASTER B4/B3，响应表层赤铁矿、针铁矿、黄钾铁矾等三价铁氧化物的可见光/近红外光谱特征。较强的响应可用于圈出富铁风化物、铁质覆盖或可能的氧化蚀变地带。硫化矿体经地表氧化也可能形成富铁氧化物的帽状风化带，因此它可作为寻找浅表蚀变/氧化的线索之一。",
+      "caveat": "铁氧化物并非金矿专属。普通富铁岩石、红层、土壤、砾石和风化也会产生响应。此层尤其受干植被、绿色植被混合和表层覆盖影响，不应将高值直接称为矿化或金帽。",
+      "source": "CSIRO, Australian ASTER Geoscience Product Notes, VNIR-SWIR products table, Ferric oxide content (B4/B3), accuracy and applications",
+      "url": "https://geodownloads.dmp.wa.gov.au/downloads/geophysics/71088/Australian_ASTER_Geoscience_Product_Notes.pdf"
+    },
+    {
+      "id": "aloh-content",
+      "title": "AlOH Group Content 铝羟基矿物组含量",
+      "layers": [
+        "AlOH_Group_Content"
+      ],
+      "keywords": [
+        "AlOH",
+        "Al-OH",
+        "aluminum hydroxyl",
+        "白云母",
+        "伊利石",
+        "叶蜡石",
+        "高岭石",
+        "蒙脱石",
+        "黏土",
+        "粘土",
+        "绢英岩化",
+        "phyllic",
+        "argillic",
+        "sericite",
+        "clay"
+      ],
+      "text": "产品比值为 (B5+B7)/B6。B6 位于约 2.2 微米 Al-OH 吸收特征附近，B5 与 B7 位于吸收边缘。该层是含铝羟基矿物组的吸收深度/含量代理，可对绢云母、白云母/伊利石、叶蜡石、高岭石及部分铝质蒙脱石等的地表响应敏感。成矿热液的绢英岩化、泥化或高级泥化可能使这些矿物组合在空间上成带，因此高响应可作为检查蚀变带的线索。",
+      "caveat": "它不是矿物直接定量，也不直接指示金含量。AlOH 黏土、层理/岩性本身、saprolite 风化壳和覆盖搬运物都可产生高响应。该版本需小心植被、碳酸盐、云和混合像元。孤立热点要与 AlOH Composition、铁质图层、岩性与实地光谱合看。",
+      "source": "CSIRO, Australian ASTER Geoscience Product Notes, section 8 AlOH group content, algorithm (B5+B7)/B6 and applications",
+      "url": "https://geodownloads.dmp.wa.gov.au/downloads/geophysics/71088/Australian_ASTER_Geoscience_Product_Notes.pdf"
+    },
+    {
+      "id": "aloh-composition",
+      "title": "AlOH Group Composition 铝羟基矿物组组成",
+      "layers": [
+        "AlOH_Group_Composition"
+      ],
+      "keywords": [
+        "AlOH composition",
+        "白云母",
+        "伊利石",
+        "叶蜡石",
+        "高岭石",
+        "蒙脱石",
+        "phengite",
+        "paragonite",
+        "kaolinite",
+        "组成"
+      ],
+      "text": "产品以 B5/B7 表现约 2.2 微米 AlOH 吸收形态的位置变化。产品说明将不同端元与较富铝的有序高岭石/白云母、伊利石、叶蜡石，以及相对富硅的白云母（phengite）/蒙脱石等组合相关联。它提示铝羟基矿物组合发生变化的位置，可协助辨认可能的蚀变分带。",
+      "caveat": "这是组成的光谱代理，不是 AlOH 总量。CSIRO 指出 content 与 composition 不应当互相相关或混为一谈。需先确认 AlOH Content 足够、掩膜有效，再看 composition。绿植、干植被、云影、碳酸盐、坡向和火烧痕会改变颜色。",
+      "source": "CSIRO, Australian ASTER Geoscience Product Notes, section 9 AlOH group composition, B5/B7 and masks",
+      "url": "https://geodownloads.dmp.wa.gov.au/downloads/geophysics/71088/Australian_ASTER_Geoscience_Product_Notes.pdf"
+    },
+    {
+      "id": "mgoh-content",
+      "title": "MgOH Group Content 镁羟基矿物组含量",
+      "layers": [
+        "MgOH_Group_Content"
+      ],
+      "keywords": [
+        "MgOH",
+        "chlorite",
+        "epidote",
+        "talc",
+        "serpentine",
+        "amphibole",
+        "绿泥石",
+        "绿帘石",
+        "滑石",
+        "蛇纹石",
+        "角闪石",
+        "碳酸盐",
+        "propylitic",
+        "丙级蚀变"
+      ],
+      "text": "产品比值为 (B6+B9)/(B7+B8)，对含 Mg/Fe-OH 的三八面体矿物组如绿泥石、绿帘石、角闪石、滑石、蛇纹石，以及部分碳酸盐岩表现响应。与绿泥石、角闪石、碳酸盐相关的空间带可在某些热液体系中反映外围丙级蚀变，或帮助分辨基性/超基性岩和碳酸盐岩单元。",
+      "caveat": "MgOH 不是金矿指数。普通基性岩、超基性岩和碳酸盐岩会产生该光谱响应。云、干植被、地表覆盖与矿物混合也会改变信号。需结合 Ferrous-in-MgOH、FeOH、AlOH、地质图和构造判断。",
+      "source": "CSIRO, Australian ASTER Geoscience Product Notes, section 12 MgOH group content, (B6+B9)/(B7+B8)",
+      "url": "https://geodownloads.dmp.wa.gov.au/downloads/geophysics/71088/Australian_ASTER_Geoscience_Product_Notes.pdf"
+    },
+    {
+      "id": "opaque-index",
+      "title": "Opaque Index 不透明矿物指数",
+      "layers": [
+        "Opaque_Index"
+      ],
+      "keywords": [
+        "opaque",
+        "magnetite",
+        "maghemite",
+        "sulphide",
+        "sulfide",
+        "graphitic shale",
+        "不透明矿物",
+        "磁铁矿",
+        "锰氧化物",
+        "石墨",
+        "硫化物",
+        "BIF"
+      ],
+      "text": "该指数为 B1/B4，对地表较暗或在特定可见光/近红外波段呈不同响应的物质敏感。产品说明举例包括磁铁矿及条带状铁建造、磁赤铁矿砾石、锰氧化物、石墨质页岩以及未氧化环境里的部分硫化物。因此它可协助辨认某些基性—铁质岩石单元或暗色矿物富集区。",
+      "caveat": "该指标也会受云影、太阳反光、地表亮度、植被变化、烟尘和近期火烧产生的黑灰显著干扰。不能由这个层单独判断有硫化物或金矿。",
+      "source": "CSIRO, Australian ASTER Geoscience Product Notes, section 7 Opaque index, B1/B4 and limitations",
+      "url": "https://geodownloads.dmp.wa.gov.au/downloads/geophysics/71088/Australian_ASTER_Geoscience_Product_Notes.pdf"
+    },
+    {
+      "id": "silica-index",
+      "title": "Silica Index 硅质指数",
+      "layers": [
+        "Silica_Index"
+      ],
+      "keywords": [
+        "silica",
+        "silicification",
+        "SiO2",
+        "silcrete",
+        "quartz vein",
+        "硅质",
+        "硅化",
+        "二氧化硅",
+        "石英脉",
+        "脉石英",
+        "粒径",
+        "粒度"
+      ],
+      "text": "西澳产品说明使用 B13/B10 作为 ASTER 热红外 SiO2 光谱特征的宽泛代理。含量响应可能来自石英、硅质岩、硅结壳、石英脉或热液硅化。热液系统中的硅化带可帮助追踪流体通道或蚀变中心，所以可作为需要地质检查的图面线索。",
+      "caveat": "不专属于热液或成矿。石英岩、长石、富石英沉积物、硅质砾石和冲积物都能给出相似信号。颗粒大小、表层覆盖、云顶、植被和传感器条带影响明显。报告中，该版本 ASTER 热红外产品列为尚未验证，应谨慎使用。",
+      "source": "CSIRO, Australian ASTER Geoscience Product Notes, Table 3 ASTER TIR products, Silica Index B13/B10, noted not validated",
+      "url": "https://geodownloads.dmp.wa.gov.au/downloads/geophysics/71088/Australian_ASTER_Geoscience_Product_Notes.pdf"
+    },
+    {
+      "id": "quartz-index",
+      "title": "Quartz Index 石英指数",
+      "layers": [
+        "Quartz_Index"
+      ],
+      "keywords": [
+        "quartz",
+        "B11",
+        "quartz vein",
+        "石英",
+        "石英脉",
+        "硅质",
+        "opal",
+        "蛋白石",
+        "条带"
+      ],
+      "text": "产品以 B11/(B10+B12) 协助分辨热红外光谱中的石英响应，可与 Silica Index 配对，以区分较明确的石英响应与蛋白石质低有序硅质、其他硅酸盐等。石英脉或硅质脉系有时是热液找矿的区域线索。",
+      "caveat": "它不是石英含量的直接测量，原产品说明指出该层准确度低，容易出现不连续条带和云顶亮斑，宜作为辅助图层，并与岩性、露头和 Silica Index 一起复核。",
+      "source": "CSIRO, Australian ASTER Geoscience Product Notes, Table 3 ASTER TIR products, Quartz Index B11/(B10+B12)",
+      "url": "https://geodownloads.dmp.wa.gov.au/downloads/geophysics/71088/Australian_ASTER_Geoscience_Product_Notes.pdf"
+    },
+    {
+      "id": "gold-orogenic-model",
+      "title": "西澳绿岩带造山型金矿模型",
+      "kinds": [
+        "gold",
+        "orogenic",
+        "造山型金矿",
+        "greenstone",
+        "绿岩带",
+        "Yilgarn",
+        "Yilgarn Craton",
+        "fault",
+        "shear zone",
+        "断裂",
+        "剪切带",
+        "石英脉",
+        "碳酸盐化"
+      ],
+      "body": "GSWA 与 USGS 的矿物系统模型描述，西澳克拉通的造山型金矿常与绿岩带、区域级深断裂、较次级的剪切带/裂隙和石英-碳酸盐-硫化物脉有关。变质流体可沿断裂运移，在弯折、交汇或岩性/化学条件合适的位置沉淀金。ASTER 面状蚀变矿物异常只能提示地表蚀变响应，不能直接描出深部断裂或判定地下金矿。",
+      "caveat": "仅凭现有 ASTER 指数不足以判定这些场景就是造山型金矿。需核对具体地点的绿岩带、断裂、围岩、地球化学和矿床记录。不同金矿类型的成矿过程不同。",
+      "source": "USGS Data Release 1198; Groves et al. on Yilgarn orogenic gold; GSWA Mineral Systems Atlas",
+      "url": "https://pubs.usgs.gov/publication/dr1198/full"
+    },
+    {
+      "id": "gold-epithermal-model",
+      "title": "浅成低温热液金银矿床模型",
+      "kinds": [
+        "epithermal",
+        "浅成低温热液",
+        "浅成热液",
+        "金银",
+        "volcanic",
+        "alunite",
+        "kaolinite",
+        "pyrophyllite",
+        "硅化"
+      ],
+      "body": "USGS 矿床模型将明矾石、叶蜡石、高岭石、蒙脱石和蛋白石/玉髓质二氧化硅等列为部分浅成低温热液体系的蚀变矿物组合。AlOH、Silica、Fe-oxide 等 ASTER 层如果在空间上形成相互支持的蚀变组合，可作为检查热液蚀变晕的理论依据。",
+      "caveat": "它们也可由其它非矿化热液活动、风化、沉积或表层覆盖形成。用这些图层只能提出需要查证的矿床模型假设，需结合当地火山-侵入岩、断裂、地化和现场矿物学判断。",
+      "source": "John et al., Descriptive Models for Epithermal Gold-Silver Deposits, USGS SIR 2010-5070-Q",
+      "url": "https://pubs.usgs.gov/publication/sir20105070Q"
+    },
+    {
+      "id": "porphyry-cu-au-model",
+      "title": "斑岩铜金矿的热液蚀变分带",
+      "kinds": [
+        "porphyry",
+        "porphyry copper",
+        "斑岩铜",
+        "斑岩铜金",
+        "hydrothermal",
+        "phyllic",
+        "argillic",
+        "propylitic",
+        "白云母",
+        "绿泥石",
+        "蚀变分带"
+      ],
+      "body": "典型斑岩 Cu±Au 系统可能存在由侵入岩中心向外变化的热液蚀变组合，例如钾化向绢英岩化/泥化再向绿泥石-绿帘石-碳酸盐过渡。AlOH、Fe/Mg-OH、铁氧化物与硅质图层的空间关系可用来寻找表面蚀变组合，作为检查斑岩类模型的区域依据之一。",
+      "caveat": "每种图层都不是斑岩矿的专属指标，地表岩性、植被、风化及粒度都可能模拟或遮盖这些信号。没有侵入岩体、构造、地化和地质年代等证据时，不应断定该场景属于斑岩系统。",
+      "source": "USGS Hydrothermal Alteration Maps from ASTER, OFR 2013-1139; USGS Porphyry Cu deposit model",
+      "url": "https://pubs.usgs.gov/of/2013/1139/"
+    },
+    {
+      "id": "mineral-systems-reasoning",
+      "title": "矿物系统思路：从表面指标回到可检验的成矿过程",
+      "kinds": [
+        "RAG",
+        "矿物系统",
+        "理论依据",
+        "解释",
+        "探矿依据",
+        "prospecting",
+        "mineral system",
+        "source",
+        "transport",
+        "trap",
+        "证据组合"
+      ],
+      "body": "GSWA 矿物系统思路把成矿过程拆成有利地质背景、金属和流体来源、流体运移通道、沉淀陷阱与矿体保存等可制图问题。遥感光谱异常为这些过程提供的是表层代理线索。解释时依次说明影像测量的材料属性、它与蚀变矿物的关系、在何种矿床模型里相关、缺了哪些决定矿床的地质控制，以及可以用什么独立资料核查。",
+      "caveat": "一张或几张 ASTER 指数图本身不包含完整矿床模型。RAG 知识只能提供已有理论之间的联系；若场景没有断裂、地层、构造、化探和可靠矿化位置数据，不能据此确认矿种、成因、成矿概率或靶区真值。",
+      "source": "Geological Survey of Western Australia, Mineral Systems Atlas guide; USGS ASTER alteration mapping and mineral deposit models",
+      "url": "https://www.wa.gov.au/service/natural-resources/mineral-resources/access-the-mineral-systems-atlas"
+    }
+  ]
+}

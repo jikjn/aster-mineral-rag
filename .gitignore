@@ -1,0 +1,11 @@
+.env
+node_modules/
+runtime/research/
+runtime/results/
+runtime/tmp/
+runtime/logs/
+runtime/.cache/
+**/__pycache__/
+**/*.pyc
+.DS_Store
+Thumbs.db
