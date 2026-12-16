@@ -24,6 +24,8 @@
 - `runtime/prepare_aster_rag.py` 从原始 GeoTIFF 生成网页预览和本机目录索引。
 - `docs/EXPLAINER.md` 面向讲解者，说明系统如何工作。
 - `docs/INTEGRATION.md` 面向同事，说明接口与扩展方式。
+- `docs/DEMO.md` 记录一次真实运行的输入与输出要点。
+- `docs/VALIDATION.md` 说明当前标签情况和为何没有准确率数字。
 
 当前检索按图层对应关系和关键词从 12 段已整理资料中选取相关内容，再交给 LLM。资料库可以继续扩充，检索方式也可以在保持来源可追溯的前提下迭代。
 

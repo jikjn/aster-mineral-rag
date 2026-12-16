@@ -165,7 +165,7 @@ const server = createServer(async (request, response) => {
   if (request.method === 'GET' && (url.pathname === '/' || url.pathname === '/index.html')) return sendStatic(response, '/index.html')
   const localPath = url.pathname
   if (localPath === '/app.js' || localPath === '/styles.css') return sendStatic(response, localPath)
-  const doc = url.pathname.match(/^\/docs\/(EXPLAINER|DATA)\.md$/)
+  const doc = url.pathname.match(/^\/docs\/(EXPLAINER|DATA|DEMO|VALIDATION)\.md$/)
   if (request.method === 'GET' && doc) return sendDoc(response, doc[1] + '.md')
   return sendJson(response, 404, { error: 'Not found.' })
 })
