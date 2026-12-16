@@ -1,7 +1,7 @@
 import { createReadStream } from 'node:fs'
 import { access, readFile } from 'node:fs/promises'
 import { createServer } from 'node:http'
-import { extname, join, normalize, relative, resolve, sep } from 'node:path'
+import { extname, join, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { publicAsterCatalog, retrieveAsterEvidence } from './runtime/aster-rag.mjs'
 
@@ -163,7 +163,7 @@ const server = createServer(async (request, response) => {
     }
   }
   if (request.method === 'GET' && (url.pathname === '/' || url.pathname === '/index.html')) return sendStatic(response, '/index.html')
-  const localPath = normalize(url.pathname)
+  const localPath = url.pathname
   if (localPath === '/app.js' || localPath === '/styles.css') return sendStatic(response, localPath)
   const doc = url.pathname.match(/^\/docs\/(EXPLAINER|DATA)\.md$/)
   if (request.method === 'GET' && doc) return sendDoc(response, doc[1] + '.md')
